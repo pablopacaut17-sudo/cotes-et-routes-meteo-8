@@ -332,16 +332,157 @@
    2002,
    2001,
    2000
+  ],
+  "ZGYL": [
+   2026
+  ],
+  "ZYYJ": [
+   2026
+  ],
+  "CYNL": [
+   2026
+  ],
+  "CYHH": [
+   2026
+  ],
+  "ZSYT": [
+   2025,
+   2023,
+   2016,
+   2014,
+   2012,
+   2011,
+   2010,
+   2009,
+   2008,
+   2007,
+   2006,
+   2005,
+   2004,
+   2003,
+   2002,
+   2001,
+   2000
+  ],
+  "RKNY": [
+   2002,
+   2001,
+   2000
+  ],
+  "ZSYN": [
+   2026
+  ],
+  "CYKP": [
+   2013,
+   2012,
+   2011,
+   2010,
+   2009,
+   2008,
+   2007,
+   2006,
+   2005,
+   2004,
+   2003,
+   2002,
+   2001,
+   2000
+  ],
+  "CYOH": [
+   2026
+  ],
+  "DNYO": [
+   2018,
+   2017,
+   2016,
+   2015,
+   2014,
+   2013
+  ],
+  "VQTY": [
+   2026
+  ],
+  "CYPM": [
+   2026
+  ],
+  "CYPO": [
+   2013,
+   2012,
+   2011,
+   2010,
+   2009,
+   2008,
+   2007,
+   2006,
+   2005,
+   2004,
+   2003,
+   2002,
+   2001,
+   2000
+  ],
+  "CYPZ": [
+   2026
+  ],
+  "CYQN": [
+   2026
+  ],
+  "CYCA": [
+   2017,
+   2016,
+   2015,
+   2014,
+   2013,
+   2012,
+   2011,
+   2010,
+   2009,
+   2008,
+   2007,
+   2006,
+   2005,
+   2004,
+   2003,
+   2002,
+   2001,
+   2000
+  ],
+  "CYRO": [
+   2026
+  ],
+  "CYRS": [
+   2026
+  ],
+  "ZYSQ": [
+   2026
+  ],
+  "CYST": [
+   2026
+  ],
+  "ZWYT": [
+   2026
+  ],
+  "ZSYA": [
+   2026
+  ],
+  "ZLYS": [
+   2026
+  ],
+  "CYVZ": [
+   2026
+  ],
+  "CYWP": [
+   2026
   ]
  },
  "source": "Iowa Environmental Mesonet (Iowa State University), archive ASOS/METAR, accès libre",
  "aeroports_prevus": 240,
- "aeroports_ranges": 61,
- "aeroports_restants": 153,
- "restants": 153,
- "fichiers": 1423,
- "bulletins": 14230631,
- "taille_mo": 239.7,
+ "aeroports_ranges": 130,
+ "aeroports_restants": 65,
+ "restants": 65,
+ "fichiers": 3201,
+ "bulletins": 31886509,
+ "taille_mo": 548.3,
  "plein": false,
  "sans_donnees": [
   "AGGY",
@@ -356,22 +497,41 @@
   "CYFH",
   "CYGO",
   "CYGZ",
+  "CYHH",
   "CYHO",
   "CYHP",
   "CYHR",
   "CYIF",
+  "CYNL",
+  "CYOH",
+  "CYPM",
+  "CYPZ",
+  "CYQN",
+  "CYRO",
+  "CYRS",
+  "CYST",
+  "CYVZ",
+  "CYWP",
   "CZSN",
   "CZTA",
   "MRQP",
   "NFSW",
+  "VQTY",
   "YTGM",
   "ZBES",
+  "ZGYL",
+  "ZLYS",
   "ZSXZ",
+  "ZSYA",
   "ZSYC",
+  "ZSYN",
   "ZUYB",
   "ZWYN",
+  "ZWYT",
+  "ZYSQ",
+  "ZYYJ",
   "ZYYK"
  ],
- "maj": "2026-12-08 17:11 UTC",
+ "maj": "2026-12-08 22:27 UTC",
  "etat": "rattrapage en cours"
 }

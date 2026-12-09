@@ -1,5 +1,5 @@
 {
- "maj_annee_en_cours": "2026-12-08",
+ "maj_annee_en_cours": "2026-12-09",
  "annees_vides": {
   "MRQP": [
    2026
@@ -647,7 +647,7 @@
  "aeroports_restants": 0,
  "restants": 0,
  "fichiers": 4273,
- "bulletins": 41327852,
+ "bulletins": 41329114,
  "taille_mo": 702.5,
  "plein": false,
  "sans_donnees": [
@@ -720,6 +720,6 @@
   "ZYYJ",
   "ZYYK"
  ],
- "maj": "2026-12-09 02:05 UTC",
+ "maj": "2026-12-09 08:28 UTC",
  "etat": "complet"
 }

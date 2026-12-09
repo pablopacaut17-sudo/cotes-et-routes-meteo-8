@@ -473,16 +473,182 @@
   ],
   "CYWP": [
    2026
+  ],
+  "ZGYY": [
+   2026
+  ],
+  "ZLZY": [
+   2026
+  ],
+  "ZPZT": [
+   2026
+  ],
+  "OIZC": [
+   2026
+  ],
+  "SCQP": [
+   2023,
+   2022,
+   2013,
+   2012,
+   2011,
+   2010,
+   2009,
+   2008,
+   2007,
+   2006,
+   2005,
+   2004,
+   2003,
+   2002,
+   2001,
+   2000
+  ],
+  "OMDL": [
+   2026
+  ],
+  "CBBC": [
+   2005,
+   2002,
+   2001,
+   2000
+  ],
+  "CZEM": [
+   2010
+  ],
+  "CZFD": [
+   2026
+  ],
+  "ZWZS": [
+   2026
+  ],
+  "CZGI": [
+   2026
+  ],
+  "ZGZJ": [
+   2026
+  ],
+  "ZLZW": [
+   2026
+  ],
+  "UUBW": [
+   2012,
+   2011,
+   2010,
+   2009,
+   2008,
+   2007,
+   2006,
+   2005,
+   2004,
+   2003,
+   2002,
+   2001,
+   2000
+  ],
+  "UEVV": [
+   2026
+  ],
+  "CZKE": [
+   2026
+  ],
+  "UESU": [
+   2026
+  ],
+  "CZMT": [
+   2004,
+   2003,
+   2002,
+   2001,
+   2000
+  ],
+  "DRZR": [
+   2018
+  ],
+  "YNWN": [
+   2025,
+   2024,
+   2023,
+   2012,
+   2011,
+   2010,
+   2009,
+   2008,
+   2007,
+   2006,
+   2005,
+   2004,
+   2003,
+   2002,
+   2001,
+   2000
+  ],
+  "SCJO": [
+   2002,
+   2001,
+   2000
+  ],
+  "CZPB": [
+   2026
+  ],
+  "SCPC": [
+   2026
+  ],
+  "ZBZJ": [
+   2026
+  ],
+  "CZRJ": [
+   2026
+  ],
+  "MYSM": [
+   2019,
+   2018,
+   2017,
+   2016,
+   2015,
+   2014,
+   2013,
+   2012,
+   2011,
+   2010,
+   2009,
+   2008,
+   2007,
+   2006,
+   2005,
+   2004,
+   2003,
+   2002,
+   2001,
+   2000
+  ],
+  "CZSJ": [
+   2005
+  ],
+  "CZTM": [
+   2026
+  ],
+  "CZWL": [
+   2026
+  ],
+  "ZUZY": [
+   2026
+  ],
+  "VGSY": [
+   2026
+  ],
+  "ZSZF": [
+   2026
   ]
  },
  "source": "Iowa Environmental Mesonet (Iowa State University), archive ASOS/METAR, accès libre",
  "aeroports_prevus": 240,
- "aeroports_ranges": 130,
- "aeroports_restants": 65,
- "restants": 65,
- "fichiers": 3201,
- "bulletins": 31886509,
- "taille_mo": 548.3,
+ "aeroports_ranges": 172,
+ "aeroports_restants": 0,
+ "restants": 0,
+ "fichiers": 4273,
+ "bulletins": 41327852,
+ "taille_mo": 702.5,
  "plein": false,
  "sans_donnees": [
   "AGGY",
@@ -512,26 +678,48 @@
   "CYST",
   "CYVZ",
   "CYWP",
+  "CZFD",
+  "CZGI",
+  "CZKE",
+  "CZPB",
+  "CZRJ",
   "CZSN",
   "CZTA",
+  "CZTM",
+  "CZWL",
   "MRQP",
   "NFSW",
+  "OIZC",
+  "OMDL",
+  "SCPC",
+  "UESU",
+  "UEVV",
+  "VGSY",
   "VQTY",
   "YTGM",
   "ZBES",
+  "ZBZJ",
   "ZGYL",
+  "ZGYY",
+  "ZGZJ",
   "ZLYS",
+  "ZLZW",
+  "ZLZY",
+  "ZPZT",
   "ZSXZ",
   "ZSYA",
   "ZSYC",
   "ZSYN",
+  "ZSZF",
   "ZUYB",
+  "ZUZY",
   "ZWYN",
   "ZWYT",
+  "ZWZS",
   "ZYSQ",
   "ZYYJ",
   "ZYYK"
  ],
- "maj": "2026-12-08 22:27 UTC",
- "etat": "rattrapage en cours"
+ "maj": "2026-12-09 02:05 UTC",
+ "etat": "complet"
 }

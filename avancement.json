@@ -648,7 +648,7 @@
  "restants": 0,
  "fichiers": 4273,
  "bulletins": 41329114,
- "taille_mo": 702.7,
+ "taille_mo": 702.8,
  "plein": false,
  "sans_donnees": [
   "AGGY",
@@ -720,6 +720,6 @@
   "ZYYJ",
   "ZYYK"
  ],
- "maj": "2026-12-11 08:10 UTC",
+ "maj": "2026-12-11 09:47 UTC",
  "etat": "complet"
 }

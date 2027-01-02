@@ -750,9 +750,9 @@
  "aeroports_ranges": 172,
  "aeroports_restants": 0,
  "restants": 0,
- "fichiers": 4409,
+ "fichiers": 4420,
  "bulletins": 41329114,
- "taille_mo": 704.7,
+ "taille_mo": 704.8,
  "plein": false,
  "sans_donnees": [
   "AGGY",
@@ -824,6 +824,6 @@
   "ZYYJ",
   "ZYYK"
  ],
- "maj": "2027-01-02 09:40 UTC",
+ "maj": "2027-01-02 09:41 UTC",
  "etat": "complet"
 }

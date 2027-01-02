@@ -750,7 +750,7 @@
  "aeroports_ranges": 172,
  "aeroports_restants": 0,
  "restants": 0,
- "fichiers": 4420,
+ "fichiers": 4409,
  "bulletins": 41329114,
  "taille_mo": 704.7,
  "plein": false,
@@ -824,6 +824,6 @@
   "ZYYJ",
   "ZYYK"
  ],
- "maj": "2027-01-02 07:09 UTC",
+ "maj": "2027-01-02 09:40 UTC",
  "etat": "complet"
 }
